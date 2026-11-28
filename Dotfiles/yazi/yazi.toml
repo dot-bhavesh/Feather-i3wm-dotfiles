@@ -1,0 +1,13 @@
+[preview]
+#k Force yazi to use chafa for image rendering
+image_delay = 99
+image_filter = "nearest"
+image_quality = 50
+max_width = 600
+max_height = 900
+
+# Tell yazi how to handle previews
+[opener]
+edit = [
+  { run = 'nvim %s', block = true, desc = "Neovim" }
+]

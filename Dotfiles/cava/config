@@ -1,0 +1,28 @@
+[general]
+# Adjust the number of bars to fit your preferred terminal width
+bars = 45
+bar_width = 2
+bar_spacing = 1
+framerate = 60
+
+[input]
+# Use pipewire or pulse depending on your audio setup
+method = pulse
+source = auto
+
+[output]
+method = ncurses
+channels = stereo
+mono = top
+
+[color]
+# 'default' allows your terminal's background transparency to show through
+background = default
+
+# Custom gradient matching your blue/cyan/magenta color scheme
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#7c6f64'
+gradient_color_2 = '#bdae8b'
+gradient_color_3 = '#d5c4a1'
+gradient_color_4 = '#ebdbb2'

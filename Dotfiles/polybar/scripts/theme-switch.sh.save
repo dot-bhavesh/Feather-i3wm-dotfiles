@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+
+# Base directories
+POLYBAR_DIR="$HOME/.config/i3/polybar"
+ROFI_DIR="$HOME/.config/rofi"
+WALLPAPER_DIR="/home/bhavesh/Desktop/Everything/Wallpaper"
+
+# List of available themes
+options="Blue\nEvergreen\nMonochrome\nGreek"
+
+# Prompt user via Rofi dmenu
+chosen="$(echo -e "$options" | rofi -dmenu -i -p "Select Theme:")"
+
+# Exit if nothing selected
+[[ -z "$chosen" ]] && exit 0
+
+# Convert choice to lowercase for directory mapping
+theme_name=$(echo "$chosen" | tr '[:upper:]' '[:lower:]')
+
+# Define target paths for the chosen theme assets
+THEME_POLYBAR_COLORS="$POLYBAR_DIR/themes/$theme_name/colors.ini"
+THEME_ROFI_COLORS="$ROFI_DIR/themes/$theme_name/colors.rasi"
+THEME_WALL_DIR="$WALLPAPER_DIR/$theme_name"
+
+# 1. Apply Polybar Colors if the file exists
+if [ -f "$THEME_POLYBAR_COLORS" ]; then
+  cp "$THEME_POLYBAR_COLORS" "$POLYBAR_DIR/colors.ini"
+else
+# Convert choice to lowercase for directory mapping
+theme_name=$(echo "$chosen" | tr '[:upper:]' '[:lower:]')
+
+# Save current theme state for the wallpaper selector
+echo "$theme_name" > "$POLYBAR_DIR/.current_theme"  notify-send "Theme Switcher" "Polybar colors file missing for $chosen!"
+  exit 1
+fi
+
+# 2. Apply Rofi Colors if the file exists
+if [ -f "$THEME_ROFI_COLORS" ]; then
+  cp "$THEME_ROFI_COLORS" "$ROFI_DIR/colors.rasi"
+else
+  notify-send "Theme Switcher" "Rofi colors file missing for $chosen!"
+  exit 1
+fi
+
+# 3. Apply a random wallpaper from the theme folder if it exists
+if [ -d "$THEME_WALL_DIR" ]; then
+  # Find image files and pick one at random
+  random_wall=$(find "$THEME_WALL_DIR" -type f \( -name "*.jpg" -o -name "*.jpeg" -o -name "*.png" -o -name "*.webp" \) | shuf -n 1)
+  if [ -n "$random_wall" ]; then
+    feh --bg-fill "$random_wall"
+  fi
+fi
+
+# 4. Restart Polybar using your launch script
+"$POLYBAR_DIR/launch.sh"
+
+notify-send "Theme Switcher" "Successfully switched to $chosen theme!"

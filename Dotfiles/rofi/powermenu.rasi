@@ -1,0 +1,96 @@
+/****************************************************************
+ * ROUNDED POWER MENU — TYPE-5, STYLE-2
+ ****************************************************************/
+@import "colors.rasi"
+
+* {
+    font:   "JetBrainsMono Nerd Font 10";
+    
+    bg0:    @bg;
+    bg1:    @surface;
+    fg0:    @text-main;
+    accent: @selected-bg;
+    urgent: @border-blue;
+}
+
+configuration {
+    show-icons:         false;
+    sleek-mode:         true;
+    hover-select:       true;
+    me-select-entry:    "MousePrimary";
+    me-accept-entry:    "!MousePrimary";
+}
+
+window {
+    transparency:       "real";
+    location:           center;
+    anchor:             center;
+    fullscreen:         false;
+    width:              72px;
+    x-offset:           645px;
+    y-offset:           0px;
+    enabled:            true;
+    margin:             0px;
+    padding:            0px;
+    border:             2px solid;
+    border-color:       @border-blue;
+    border-radius:      16px;
+    cursor:             "default";
+    background-color:   @bg0;
+    text-color:         @fg0;
+}
+
+mainbox {
+    enabled:            true;
+    spacing:            12px;
+    margin:             0px;
+    padding:            12px;
+    background-color:   transparent;
+    children:           [ "listview" ];
+}
+
+listview {
+    enabled:            true;
+    columns:            1;
+    lines:              3;
+    cycle:              true;
+    dynamic:            true;
+    scrollbar:          false;
+    layout:             vertical;
+    fixed-height:       false;
+    fixed-columns:      true;
+    spacing:            14px;
+    margin:             0px;
+    padding:            0px;
+    background-color:   transparent;
+    text-color:         @fg0;
+    cursor:             "default";
+}
+
+element {
+    enabled:            true;
+    spacing:            0px;
+    margin:             0px;
+    padding:            16px 0px;
+    border:             0px solid;
+    border-radius:      12px;
+    background-color:   @bg1;
+    text-color:         @fg0;
+    cursor:             pointer;
+    orientation:        vertical;
+}
+
+element-text {
+    enabled:            true;
+    font:               "feather 18";
+    background-color:   transparent;
+    text-color:         inherit;
+    cursor:             inherit;
+    horizontal-align:   0.5;
+    vertical-align:     0.5;
+}
+
+element selected.normal {
+    background-color:   @accent;
+    text-color:         #11111be6;
+}

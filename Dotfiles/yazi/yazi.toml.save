@@ -1,0 +1,17 @@
+[plugin]
+previewers = [
+	{ mime = "image/*", run = "chafa" }
+]
+[preview]
+# Force yazi to use chafa for image rendering
+image_filter = "nearest"
+image_quality = 50
+max_width = 600
+max_height = 900
+
+# Tell yazi how to handle previews
+[opener]
+[preview.image]
+# If your yazi version uses a specific preview block, ensure chafa is designated
+mime = "image/*"
+run = "chafa"

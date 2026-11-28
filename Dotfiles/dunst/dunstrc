@@ -1,0 +1,30 @@
+[global]
+    font = JetBrainsMono Nerd Font 10
+    width = 320
+    offset = 12x42
+    origin = top-right
+    corner_radius = 8
+    frame_width = 2
+    frame_color = "#b4befe"
+    separator_color = frame
+    padding = 12
+    horizontal_padding = 14
+    gap_size = 6
+    icon_position = left
+    max_icon_size = 48
+
+[urgency_low]
+    background = "#1e1e2e"
+    foreground = "#cdd6f4"
+    timeout = 5
+
+[urgency_normal]
+    background = "#1e1e2e"
+    foreground = "#cdd6f4"
+    timeout = 8
+
+[urgency_critical]
+    background = "#1e1e2e"
+    foreground = "#fab387"
+    frame_color = "#fab387"
+    timeout = 0

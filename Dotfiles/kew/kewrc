@@ -1,0 +1,18 @@
+
+[visualizer]
+visualizerEnabled=1
+visualizerHeight=16
+visualizerColorType=2
+visualizerBarWidth=1
+
+
+[track cover]
+coverEnabled=1
+coverAnsi=0
+coverStyle=quad
+
+hideHelp=1
+hideFooter=0
+
+
+path=/home/bhavesh/Desktop/Everything/music

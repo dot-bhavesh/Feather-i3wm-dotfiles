@@ -1,0 +1,9 @@
+* {
+    bg:           #111625f2;
+    surface:      #1a2238f2;
+    surface-alt:  #2d3a5ef2;
+    selected-bg:  #3d4d7af2;
+    border-blue:  #536b9e;
+    text-main:    #a9c0e4;
+    text-mute:    #5d7199;
+}

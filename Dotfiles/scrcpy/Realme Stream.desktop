@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Realme Stream
+Comment=
+Exec=/home/bhavesh/Downloads/scrcpy-linux-x86_64-v4.0/scrcpy --max-size=1500 --max-fps=60 --keyboard=uhid --mouse=uhid --shortcut-mod=ralt
+Icon=link
+Path=/home/bhavesh/Downloads/scrcpy-linux-x86_64-v4.0/\n
+Terminal=false
+StartupNotify=false

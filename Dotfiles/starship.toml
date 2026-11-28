@@ -1,0 +1,74 @@
+# Active palette (automatically updated by theme-switch.sh)
+palette = "groovebox"
+
+# Get a clean single-line prompt pill layout
+format = """[](fg:accent)[$username](bg:accent fg:pill_fg)[$hostname](bg:accent fg:pill_fg)[](fg:accent bg:pill_bg)[ $directory ](bg:pill_bg fg:text)[ ](fg:pill_bg)"""
+
+# Set up the Username display rules
+[username]
+show_always = true
+format = "[$user]($style)"
+style_user = "bg:accent fg:pill_fg bold"
+
+# Set up the Hostname display rules
+[hostname]
+ssh_only = false
+format = "[@$hostname]($style)"
+style = "bg:accent fg:pill_fg"
+
+# Set up the Directory tracking block
+[directory]
+style = "bg:pill_bg fg:text bold"
+truncation_length = 3
+truncation_symbol = "…/"
+home_symbol = "~"
+
+# Clean up character indicators for commands
+[character]
+success_symbol = "[❯](bold #a6e3a1)"
+error_symbol = "[❯](bold #f38ba8)"
+
+# Theme Color Palettes
+[palettes.blue]
+accent = "#89b4fa"
+pill_bg = "#45475a"
+pill_fg = "#1e1e2e"
+text = "#cdd6f4"
+
+[palettes.evergreen]
+accent = "#a3be8c"
+pill_bg = "#232724"
+pill_fg = "#232724"
+text = "#eceff4"
+
+[palettes.monochrome]
+accent = "#d8dee9"
+pill_bg = "#4c566a"
+pill_fg = "#181818"
+text = "#e0e0e0"
+
+[palettes.greek]
+accent = "#ebcb8b"
+pill_bg = "#4c566a"
+pill_fg = "#1c1b1a"
+text = "#ded285"
+
+[palettes.catppuccin]
+accent = "#cba6f7"
+pill_bg = "#313244"
+pill_fg = "#1e1e2e"
+text = "#cdd6f4"
+mauve = "#cba6f7"
+pink = "#f5c2e7"
+blue = "#89b4fa"
+lavender = "#b4befe"
+base = "#1e1e2e"
+surface = "#313244"
+
+[palettes.groovebox]
+accent = "#d5c4a1"
+purple = "#bdae8b"
+pill_bg = "#3c3836"
+pill_fg = "#232724"
+text = "#ebdbb2"
+subdued = "#7c6f64"
