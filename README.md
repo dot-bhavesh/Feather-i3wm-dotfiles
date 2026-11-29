@@ -118,6 +118,7 @@ If you are currently running another desktop session on Linux Mint (such as Cinn
 2. On the Linux Mint login screen, open the session menu and choose **i3**.
 3. Log back in.
 
+
 ---
 
 ## 🎨 Theme Switching & Customization
