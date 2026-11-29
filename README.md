@@ -1,147 +1,156 @@
-Feather-i3wm-dotfiles
+# Feather-i3wm-dotfiles
 
-"WM" (https://img.shields.io/badge/WM-i3wm-89b4fa?style=for-the-badge&logo=i3&logoColor=1e1e2e)
-"Bar" (https://img.shields.io/badge/Bar-Polybar-cba6f7?style=for-the-badge)
-"Launcher" (https://img.shields.io/badge/Launcher-Rofi-a6e3a1?style=for-the-badge)
-"OS" (https://img.shields.io/badge/OS-Linux%20Mint-88c0d0?style=for-the-badge&logo=linux-mint&logoColor=1e1e2e)
+![WM](https://img.shields.io/badge/WM-i3wm-89b4fa?style=for-the-badge&logo=i3&logoColor=1e1e2e)
+![Bar](https://img.shields.io/badge/Bar-Polybar-cba6f7?style=for-the-badge)
+![Launcher](https://img.shields.io/badge/Launcher-Rofi-a6e3a1?style=for-the-badge)
+![OS](https://img.shields.io/badge/OS-Linux%20Mint-88c0d0?style=for-the-badge&logo=linux-mint&logoColor=1e1e2e)
 
-A customized Linux desktop environment built around i3wm, featuring a carefully integrated setup of Polybar, Rofi, Picom, Conky, Dunst, Neovim, Fastfetch, Yazi, Cava, Starship, and more.
-
-This repository contains my personal dotfiles, scripts, themes, wallpapers, fonts, and music configuration for Linux Mint.
+Dotfiles for **i3wm**, **Polybar**, **Rofi** (App Launcher, Wallpaper Switcher, Power Menu), **Picom**, **Conky**, **Dunst**, **Neovim**, **Fastfetch**, **Yazi**, **Cava**, **Starship**, and matching **Wallpapers** (`~/Wallpaper`) and **Music** (`~/Music`) for **Linux Mint**.
 
 ---
 
-🎥 Demo Video
-
-Watch the desktop setup in action:
+## 🎥 Demo Video
 
 https://github.com/user-attachments/assets/b64947de-7718-490c-88f2-441e6c0e9976
 
 ---
 
-🎨 Theme Showcase
+## 🎨 Theme Showcase
 
-The setup includes multiple customizable desktop themes. Click a theme to expand its screenshot gallery.
+Click any theme below to expand its 4-screenshot preview:
 
 <details open>
-<summary><b>1. Midnight Rain / Cyberpunk (Default)</b></summary><br><p align="center">
-  <img src="https://github.com/user-attachments/assets/a7fc9e71-40fe-4fb3-8d07-145eb8001fb2" width="49%" alt="Midnight Rain - Desktop Overview" />
-  <img src="https://github.com/user-attachments/assets/14698fd5-1f1e-4782-9fc5-2f4809481649" width="49%" alt="Midnight Rain - Rofi Wallpaper Switcher" />
-</p><p align="center">
-  <img src="https://github.com/user-attachments/assets/648badf0-ae06-4de7-8adb-b87abc745bf1" width="49%" alt="Midnight Rain - Rofi Launcher and Tiling" />
-  <img src="https://github.com/user-attachments/assets/527695dc-6518-4122-8d5e-9227f1f5e8bc" width="49%" alt="Midnight Rain - Rofi Power Menu" />
-</p></details><details>
-<summary><b>2. Theme 2</b></summary><br><p align="center">
-  <img src="PASTE_IMAGE_1_URL_HERE" width="49%" alt="Theme 2 - Desktop Overview" />
-  <img src="PASTE_IMAGE_2_URL_HERE" width="49%" alt="Theme 2 - Launcher" />
-</p><p align="center">
-  <img src="PASTE_IMAGE_3_URL_HERE" width="49%" alt="Theme 2 - Wallpaper Switcher" />
-  <img src="PASTE_IMAGE_4_URL_HERE" width="49%" alt="Theme 2 - Power Menu" />
-</p></details><details>
-<summary><b>3. Theme 3</b></summary><br><p align="center">
-  <img src="PASTE_IMAGE_1_URL_HERE" width="49%" alt="Theme 3 - Desktop Overview" />
-  <img src="PASTE_IMAGE_2_URL_HERE" width="49%" alt="Theme 3 - Launcher" />
-</p><p align="center">
-  <img src="PASTE_IMAGE_3_URL_HERE" width="49%" alt="Theme 3 - Wallpaper Switcher" />
-  <img src="PASTE_IMAGE_4_URL_HERE" width="49%" alt="Theme 3 - Power Menu" />
-</p></details><details>
-<summary><b>4. Theme 4</b></summary><br><p align="center">
-  <img src="PASTE_IMAGE_1_URL_HERE" width="49%" alt="Theme 4 - Desktop Overview" />
-  <img src="PASTE_IMAGE_2_URL_HERE" width="49%" alt="Theme 4 - Launcher" />
-</p><p align="center">
-  <img src="PASTE_IMAGE_3_URL_HERE" width="49%" alt="Theme 4 - Wallpaper Switcher" />
-  <img src="PASTE_IMAGE_4_URL_HERE" width="49%" alt="Theme 4 - Power Menu" />
-</p></details>---
+<summary><b>1. Midnight Rain / Cyberpunk (Default)</b></summary>
+<br>
 
-🚀 Installation Guide
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a7fc9e71-40fe-4fb3-8d07-145eb8001fb2" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Desktop Overview" />
+  <img src="https://github.com/user-attachments/assets/14698fd5-1f1e-4782-9fc5-2f4809481649" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Rofi Wallpaper Switcher" />
+</p>
 
-Tested on: Linux Mint
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/648badf0-ae06-4de7-8adb-b87abc745bf1" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Rofi Launcher & Tiling" />
+  <img src="https://github.com/user-attachments/assets/527695dc-6518-4122-8d5e-9227f1f5e8bc" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Rofi Power Menu" />
+</p>
 
-1. Clone the Repository
+</details>
 
-git clone https://github.com/dot-bhavesh/Feather-i3wm-dotfiles.git ~/Feather-i3wm-dotfiles
+<details>
+<summary><b>2. Theme 2 (Click to expand)</b></summary>
+<br>
+
+<p align="center">
+  <img src="PASTE_IMAGE_1_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 2 Screenshot 1" />
+  <img src="PASTE_IMAGE_2_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 2 Screenshot 2" />
+</p>
+
+<p align="center">
+  <img src="PASTE_IMAGE_3_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 3 Screenshot 1" />
+  <img src="PASTE_IMAGE_4_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 4 Screenshot 1" />
+</p>
+
+</details>
+
+<details>
+<summary><b>3. Theme 3 (Click to expand)</b></summary>
+<br>
+
+<p align="center">
+  <img src="PASTE_IMAGE_1_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 3 Screenshot 1" />
+  <img src="PASTE_IMAGE_2_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 3 Screenshot 2" />
+</p>
+
+<p align="center">
+  <img src="PASTE_IMAGE_3_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 3 Screenshot 3" />
+  <img src="PASTE_IMAGE_4_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 3 Screenshot 4" />
+</p>
+
+</details>
+
+<details>
+<summary><b>4. Theme 4 (Click to expand)</b></summary>
+<br>
+
+<p align="center">
+  <img src="PASTE_IMAGE_1_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 4 Screenshot 1" />
+  <img src="PASTE_IMAGE_2_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 4 Screenshot 2" />
+</p>
+
+<p align="center">
+  <img src="PASTE_IMAGE_3_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 4 Screenshot 3" />
+  <img src="PASTE_IMAGE_4_URL_HERE" width="49%" height="300" style="object-fit: cover; vertical-align: middle;" alt="Theme 4 Screenshot 4" />
+</p>
+
+</details>
+
+---
+
+## 🚀 Installation Guide (Linux Mint)
+
+### 1. Clone the Repository
+
+```bash
+git clone [https://github.com/dot-bhavesh/Feather-i3wm-dotfiles.git](https://github.com/dot-bhavesh/Feather-i3wm-dotfiles.git) ~/Feather-i3wm-dotfiles
 cd ~/Feather-i3wm-dotfiles
 
-2. Run the Installer
+2. Run install.sh
 
-Make the installation script executable:
+Make install.sh executable and run it:
 
 chmod +x install.sh
-
-Start the interactive installer:
-
 ./install.sh
 
-Interactive Installer Controls:
+Interactive Space-bar selector: Move with Up/Down (or j/k), toggle items with Space, toggle all/none with a, press f for Full Install, press Enter to apply selections, or press q to quit.
 
-Key| Action
-"↑" / "↓" or "j" / "k"| Navigate through components
-"Space"| Select / deselect an item
-"a"| Select / deselect all items
-"f"| Select Full Install
-"Enter"| Apply selected components
-"q"| Quit the installer
+Full install without interactive menu:
 
-Full Installation (without the interactive menu):
 
 ./install.sh --full
 
-What the Installer Does
+If you are currently running another desktop session on Linux Mint (such as Cinnamon or XFCE) and i3wm is not installed yet, install.sh installs i3wm first, checks for missing packages (rofi, polybar, fastfetch, yazi, cava, starship, feh, dunst, conky, flameshot, thunar, xdotool, wmctrl, pavucontrol, autotiling, etc.), installs only what is missing, backs up existing targets under ~/.config-backups/, and copies your files and media.
 
-The installer automates the setup process:
-
-- Installs i3wm if it is not already installed.
-- Checks for missing dependencies and installs only those that are required.
-- Installs components such as Rofi, Polybar, Fastfetch, Yazi, Cava, Starship, Feh, Dunst, Conky, Flameshot, Thunar, Xdotool, Wmctrl, Pavucontrol, Autotiling, and others.
-- Backs up existing configuration files to "~/.config-backups/".
-- Copies the selected dotfiles and configurations.
-- Installs fonts and supporting resources.
-- Sets up wallpapers in "~/Wallpaper" and music files in "~/Music".
-
-3. Log Into i3wm
-
-After installation:
+3. Log Into the i3 Session
 
 1. Log out of your current desktop session.
-2. On the Linux Mint login screen, open the session selector.
-3. Select i3.
-4. Log back in.
 
-Your i3wm desktop environment should now be ready.
+
+2. On the Linux Mint login screen, open the session menu and choose i3.
+
+
+3. Log back in.
+
+
+
 
 ---
 
 🎨 Theme Switching & Customization
 
-Switch between desktop themes using:
+Press Alt + Shift + T (or click the theme switcher icon on Polybar) to open the theme switcher (~/.config/i3/polybar/scripts/theme-switch.sh). It updates:
 
-"Alt + Shift + T"
+Active Polybar colors (~/.config/i3/polybar/colors.ini and .current_theme)
 
-You can also use the theme switcher icon in Polybar.
+Rofi colors (~/.config/rofi/colors.rasi)
 
-The theme switcher script is located at:
+xfce4-terminal colors via xfconf-query
 
-~/.config/i3/polybar/scripts/theme-switch.sh
+cava gradient colors (~/.config/cava/config)
 
-It automatically updates the following components:
+starship palette (~/.config/starship.toml)
 
-Component| Configuration
-Polybar| "colors.ini" and ".current_theme"
-Rofi| "colors.rasi"
-XFCE Terminal| Terminal color scheme via "xfconf-query"
-Cava| Gradient colors in "config"
-Starship| Color palette in "starship.toml"
-i3wm| Window border colors
-Wallpaper| Desktop background using Feh
+i3 window border colors (~/.config/i3/config)
 
-After switching themes, Polybar is automatically reloaded to apply the changes.
+Desktop wallpaper via feh and Polybar reload
+
+
 
 ---
 
 📚 Extra Reference & Details
 
 <details>
-<summary><b>📁 Repository Structure</b></summary><br>Feather-i3wm-dotfiles/
+<summary><b>📁 Repository Structure</b></summary>
+<br>Feather-i3wm-dotfiles/
 ├── install.sh
 ├── README.md
 └── Dotfiles/
@@ -167,207 +176,86 @@ After switching themes, Polybar is automatically reloaded to apply the changes.
     └── redshift.conf
 
 </details><details>
-<summary><b>🧩 Components Overview</b></summary><br>Window Manager — i3wm
+<summary><b>🧩 Components Overview</b></summary>
+<br>Window Manager (i3): Configures tiling splits, floating rules (Plank, Conky), gaps (inner 5, top 31), 2px pixel borders, caps:escape key remapping, Elantech touchpad settings, and background services (autotiling, feh, dunst, nm-applet, redshift-gtk, parcellite, picom, conky, polybar).
 
-- Configures tiling layouts and floating window rules.
-- Custom window gaps ("inner 5", "top 31").
-- Minimal "2px" pixel borders.
-- Custom keyboard shortcuts and workspace navigation.
-- Caps Lock remapped to Escape.
-- Elantech touchpad configuration.
-- Automatically launches background services, including Autotiling, Feh, Dunst, Network Manager Applet, Redshift GTK, Parcellite, Picom, Conky, and Polybar.
+Status Bar (Polybar): Uses rounded pill bars (left-pill, center-pill, right-pill) with workspaces.py, taskbar.py, active window display (xwindow), quick launchers (launcher-term, launcher-web, launcher-files), date/time, backlight and PulseAudio controls, compositor animation toggle (anim-toggle), theme switcher (color-switch), and power menu trigger (system-menu).
 
-Status Bar — Polybar
+Launcher & Menus (Rofi):
 
-Features a customized multi-section bar design using rounded pill modules:
+Main Launcher (config.rasi + colors.rasi): Supports drun, run, filebrowser, and window modes with icons and custom keybindings.
 
-- Left, center, and right pill sections.
-- Custom workspace and taskbar scripts.
-- Active window title display.
-- Quick application launchers.
-- Date and time display.
-- Brightness and PulseAudio controls.
-- Picom animation toggle.
-- Theme switcher.
-- System power menu.
+Wallpaper Switcher (select_wallpaper.sh): Reads the active theme from ~/.config/i3/polybar/.current_theme, lists images from ~/Wallpaper/<theme> (with fallback to ~/Wallpaper), shows thumbnail previews in Rofi, and sets the background with feh.
 
-Application Launcher & Menus — Rofi
+Power Menu (powermenu.sh + powermenu.rasi): Provides shutdown, reboot, and logout options with last login and uptime info.
 
-Includes three main interfaces:
 
-1. Application Launcher
+Compositor & Desktop Polish (Picom, Conky, Dunst, Fonts): Includes picom-build and Picom profiles (picom.conf, picom-anim.conf, picom-noanim.conf) using the xrender backend, a bottom-left Conky date widget (conky_i3.conf), Dunst notifications (dunstrc), ~/.Xresources cursor settings, and fonts (JetBrainsMono Nerd Font, Iosevka Nerd Font, Feather, Font Awesome, and icon fonts).
 
-- Application search using "drun".
-- Command execution using "run".
-- File browser.
-- Window switcher.
-- Application icons and custom styling.
+Terminal & CLI/TUI Tools (Neovim, Fastfetch, Yazi, Cava, Starship, Kew, SpotDL, Flameshot): Includes configs for Neovim, Fastfetch (with custom ASCII/logo files), Yazi file manager, Cava audio visualizer, Starship prompt, Kew music player, SpotDL, and Flameshot.
 
-2. Wallpaper Switcher
+Media & User Folders: Installs wallpapers into ~/Wallpaper and music files into ~/Music, rewriting /home/bhavesh and Desktop/Everything paths to $HOME.
 
-- Located at "~/.config/rofi/select_wallpaper.sh".
-- Automatically detects the active theme.
-- Loads wallpapers from "~/Wallpaper/<theme>".
-- Provides thumbnail previews.
-- Applies the selected wallpaper using Feh.
-
-3. Power Menu
-
-- Shutdown.
-- Reboot.
-- Logout.
-- Displays last login and system uptime information.
-
-Compositor & Desktop Customization
-
-Picom
-
-- Custom compositor configuration.
-- Animation and no-animation profiles.
-- Xrender backend.
-
-Conky
-
-- Custom bottom-left desktop date widget.
-
-Dunst
-
-- Customized notification styling.
-
-Fonts
-
-- JetBrainsMono Nerd Font.
-- Iosevka Nerd Font.
-- Feather icons.
-- Font Awesome.
-- Additional icon fonts.
-
-Terminal & CLI/TUI Tools
-
-Tool| Purpose
-Neovim| Terminal-based text editor
-Fastfetch| System information display
-Yazi| Terminal file manager
-Cava| Audio visualizer
-Starship| Custom shell prompt
-Kew| Terminal music player
-SpotDL| Music downloading tool
-Flameshot| Screenshot utility
-
-Media & User Directories
-
-The repository also includes:
-
-- Wallpapers installed in "~/Wallpaper".
-- Music files installed in "~/Music".
-- Supporting media and configuration resources.
-
-The installer replaces hardcoded "/home/bhavesh" paths and "Desktop/Everything" references with the appropriate "$HOME" paths.
 
 </details><details>
-<summary><b>⌨️ Keybindings & Controls</b></summary><br>Application Shortcuts
+<summary><b>⌨️ Keybindings & Controls</b></summary>
+<br>Shortcut	Action
 
-Shortcut| Action
-"Alt + Space"| Open Rofi application launcher
-"Alt + Tab"| Open Rofi window switcher
-"Ctrl + Shift + W"| Open wallpaper switcher
-"Ctrl + Alt + L"| Open power menu
-"Alt + Shift + T"| Open theme switcher
-"Alt + t"| Launch terminal
-"Super + b"| Launch Firefox
-"Super + e"| Open Thunar file manager
-"Ctrl + Shift + Esc"| Open XFCE Task Manager
+Alt + Space	Toggle Rofi app launcher (drun)
+Alt + Tab	Open Rofi window switcher
+Ctrl + Shift + W	Open Rofi wallpaper picker
+Ctrl + Alt + L	Open Rofi power menu
+Alt + Shift + T	Open theme switcher
+Alt + t	Launch terminal (x-terminal-emulator)
+Alt + x	Close focused window
+Alt + f	Toggle fullscreen
+Alt + Shift + Space	Toggle floating mode
+Ctrl + Alt + h / v	Split horizontal / vertical
+Ctrl + Alt + s / e	Set stacking layout / toggle split layout
+Ctrl + Alt + d	Toggle focus between tiling and floating windows
+Ctrl + Alt + a	Focus parent container
+Alt + ` 	Enter resize mode (h/j/k/l or arrow keys; Enter/Esc/Alt + `  to exit)
+Alt + q / w / e / r	Switch to workspace 1 / 2 / 3 / 4
+Alt + Shift + q / w / e / r	Move focused container to workspace 1 / 2 / 3 / 4
+Alt + h / j / k / l or Arrow Keys	Focus left / down / up / right
+Alt + Shift + h / j / k / l or Shift + Arrows	Swap focused container in direction
+Alt + Shift + c	Reload i3 configuration
+Alt + Shift + v	Restart i3 in place
+Alt + Shift + Esc	Prompt to exit i3
+Print	Take screenshot with Flameshot GUI
+Shift + Print	Take Flameshot GUI screenshot after 3-second delay
+Super + b	Launch Firefox
+Super + e	Launch Thunar file manager
+Ctrl + Shift + Esc	Open xfce4-taskmanager
+Super + Left / Right	Decrease / increase volume by 5%
+Super + Up / Down	Increase / decrease brightness by 5%
+Scroll Lock	Run ~/scroll_lock_toggle.sh
 
-Window Management
-
-Shortcut| Action
-"Alt + x"| Close focused window
-"Alt + f"| Toggle fullscreen
-"Alt + Shift + Space"| Toggle floating mode
-"Ctrl + Alt + h" / "v"| Split horizontally / vertically
-"Ctrl + Alt + s" / "e"| Set stacking layout / toggle split layout
-"Ctrl + Alt + d"| Toggle focus between tiling and floating windows
-"Ctrl + Alt + a"| Focus parent container
-"Alt + h" / "j" / "k" / "l"| Focus left / down / up / right
-"Alt + Arrow Keys"| Navigate between windows
-
-Workspace Management
-
-Shortcut| Action
-"Alt + q" / "w" / "e" / "r"| Switch to workspace 1 / 2 / 3 / 4
-"Alt + Shift + q" / "w" / "e" / "r"| Move window to workspace 1 / 2 / 3 / 4
-"Alt + Shift + h" / "j" / "k" / "l"| Move focused window in the specified direction
-"Alt + Shift + Arrow Keys"| Move focused window in the specified direction
-
-i3wm Controls
-
-Shortcut| Action
-"Alt + Shift + c"| Reload i3 configuration
-"Alt + Shift + v"| Restart i3 in place
-"Alt + Shift + Esc"| Exit i3
-`Alt + ``| Enter resize mode
-"h" / "j" / "k" / "l"| Resize focused window in resize mode
-Arrow Keys| Resize focused window in resize mode
-"Enter" / "Esc" / `Alt + ``| Exit resize mode
-
-System Controls
-
-Shortcut| Action
-"Print"| Take screenshot using Flameshot GUI
-"Shift + Print"| Take screenshot after a 3-second delay
-"Super + Left" / "Right"| Decrease / increase volume by 5%
-"Super + Up" / "Down"| Increase / decrease brightness by 5%
-"Scroll Lock"| Run "~/scroll_lock_toggle.sh"
 
 </details><details>
-<summary><b>🛠️ Commands & Troubleshooting</b></summary><br>Validate i3 Configuration
-
-Check the i3 configuration for syntax errors:
+<summary><b>🛠️ Commands & Troubleshooting</b></summary>
+<br>Validate i3 config syntax:
 
 i3 -C -c ~/.config/i3/config
 
-Restart i3 and Polybar
+Restart i3 and relaunch Polybar:
 
 i3-msg restart
 ~/.config/i3/polybar/launch.sh
 
-Rebuild Font Cache
-
-After installing additional fonts:
+Rebuild font cache after adding fonts:
 
 fc-cache -f ~/.local/share/fonts
 
-Test Rofi Menus
-
-Launch the Rofi application menu:
+Test Rofi menus directly from a terminal:
 
 rofi -show drun -show-icons
-
-Test the wallpaper switcher:
-
 ~/.config/rofi/select_wallpaper.sh
-
-Test the power menu:
-
 ~/.config/rofi/powermenu.sh
 
-Check for Hardcoded Paths
+Check for any leftover /home/bhavesh references in your active configs:
 
-Search active configurations for leftover "/home/bhavesh" references:
+grep -rn "/home/bhavesh" ~/.config/i3 ~/.config/polybar ~/.config/rofi ~/.fehbg ~/.bashrc 2>/dev/null || echo "No leftover /home/bhavesh paths found"
 
-grep -rn "/home/bhavesh" \
-~/.config/i3 \
-~/.config/polybar \
-~/.config/rofi \
-~/.fehbg \
-~/.bashrc 2>/dev/null || echo "No leftover /home/bhavesh paths found"
-
-</details>---
-
-⭐ Support
-
-If you like this setup, consider giving the repository a ⭐ on GitHub!
-
-Feel free to fork it, customize it, and make it your own.
-
-Enjoy your Feather i3wm setup!
+</details>
+```
