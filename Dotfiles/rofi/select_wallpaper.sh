@@ -11,10 +11,10 @@ else
 fi
 
 # Set wallpaper directory dynamically based on active theme
-WALLPAPER_DIR="$HOME/Wallpaper/$current_theme"
+WALLPAPER_DIR="/home/bhavesh/Desktop/Everything/Wallpaper/$current_theme"
 
 # Fallback if theme folder doesn't exist
-[ ! -d "$WALLPAPER_DIR" ] && WALLPAPER_DIR="$HOME/Wallpaper"
+[ ! -d "$WALLPAPER_DIR" ] && WALLPAPER_DIR="/home/bhavesh/Desktop/Everything/Wallpaper"
 
 # Move into the wallpaper directory to process files cleanly
 cd "$WALLPAPER_DIR" || exit 1

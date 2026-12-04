@@ -22,7 +22,7 @@ TEMP_DIM=$(get_color "fg-dim" "#565869")
 options="Blue       <span foreground='#b4befe'>●</span> <span foreground='#89b4fa'>●</span> <span foreground='#74c7ec'>●</span>
 Evergreen  <span foreground='#a3be8c'>●</span> <span foreground='#8fbcbb'>●</span> <span foreground='#ebcb8b'>●</span>
 Monochrome <span foreground='#d8dee9'>●</span> <span foreground='#4c566a'>●</span> <span foreground='#2e3440'>●</span>
-Greek      <span foreground='#ded285'>●</span> <span foreground='#d08770'>●</span> <span foreground='#ebcb8b'>●</span>
+Rose-Pine  <span foreground='#ebbcba'>●</span> <span foreground='#9ccfd8'>●</span> <span foreground='#31748f'>●</span>
 Catppuccin <span foreground='#cba6f7'>●</span> <span foreground='#f5c2e7'>●</span> <span foreground='#89b4fa'>●</span>
 Groovebox  <span foreground='#fabd2f'>●</span> <span foreground='#b8bb26'>●</span> <span foreground='#fe8019'>●</span>"
 
@@ -133,11 +133,11 @@ EOF
       sed -i "s/^gradient_color_2 = .*/gradient_color_2 = '#4c566a'/" "$CAVA_CONFIG"
       sed -i "s/^gradient_color_3 = .*/gradient_color_3 = '#d8dee9'/" "$CAVA_CONFIG"
       sed -i "s/^gradient_color_4 = .*/gradient_color_4 = '#ffffff'/" "$CAVA_CONFIG"
-    elif [ "$theme_name" = "greek" ]; then
-      sed -i "s/^gradient_color_1 = .*/gradient_color_1 = '#2b2a29'/" "$CAVA_CONFIG"
-      sed -i "s/^gradient_color_2 = .*/gradient_color_2 = '#d08770'/" "$CAVA_CONFIG"
-      sed -i "s/^gradient_color_3 = .*/gradient_color_3 = '#ebcb8b'/" "$CAVA_CONFIG"
-      sed -i "s/^gradient_color_4 = .*/gradient_color_4 = '#ded285'/" "$CAVA_CONFIG"
+    elif [ "$theme_name" = "rose-pine" ]; then
+      sed -i "s/^gradient_color_1 = .*/gradient_color_1 = '#1f1d2e'/" "$CAVA_CONFIG"
+      sed -i "s/^gradient_color_2 = .*/gradient_color_2 = '#31748f'/" "$CAVA_CONFIG"
+      sed -i "s/^gradient_color_3 = .*/gradient_color_3 = '#9ccfd8'/" "$CAVA_CONFIG"
+      sed -i "s/^gradient_color_4 = .*/gradient_color_4 = '#ebbcba'/" "$CAVA_CONFIG"
     elif [ "$theme_name" = "catppuccin" ]; then
       sed -i "s/^gradient_color_1 = .*/gradient_color_1 = '#89b4fa'/" "$CAVA_CONFIG"
       sed -i "s/^gradient_color_2 = .*/gradient_color_2 = '#74c7ec'/" "$CAVA_CONFIG"
