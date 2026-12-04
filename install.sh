@@ -323,6 +323,59 @@ install_fonts() {
   fi
 }
 
+install_kew() {
+  echo "==> Installing kew..."
+  sudo apt install -y kew 2>/dev/null || {
+    sudo apt install -y git gcc make pkg-config libfftw3-dev libopus-dev libopusfile-dev libvorbis-dev libogg-dev libchafa-dev libglib2.0-dev libtag-dev || true
+    git clone --depth 1 https://github.com/ravachol/kew.git /tmp/kew && make -C /tmp/kew && sudo make -C /tmp/kew install && rm -rf /tmp/kew
+  }
+}
+
+install_cava_and_tty_clock() {
+  echo "==> Installing cava and tty-clock..."
+  sudo apt update && sudo apt install -y cava tty-clock 2>/dev/null || sudo apt install -y cava build-essential libncurses5-dev libncursesw5-dev || true
+  if ! command -v tty-clock >/dev/null 2>&1; then
+    git clone --depth 1 https://github.com/xorg62/tty-clock.git /tmp/tty-clock && make -C /tmp/tty-clock && sudo make -C /tmp/tty-clock install && rm -rf /tmp/tty-clock
+  fi
+}
+
+install_gtk_and_fonts() {
+  echo "==> Installing Dracula GTK theme, Tela icons, and Nerd Fonts..."
+  mkdir -p "$HOME/.themes" "$HOME/.local/share/icons" "$HOME/.local/share/fonts" "$HOME/.config/gtk-3.0"
+  if [ ! -d "$HOME/.themes/Dracula" ]; then
+    curl -fsSL https://github.com/dracula/gtk/archive/master.tar.gz | tar -xz -C "$HOME/.themes"
+    [ -d "$HOME/.themes/gtk-master" ] && mv "$HOME/.themes/gtk-master" "$HOME/.themes/Dracula"
+  fi
+  if [ ! -d "$HOME/.local/share/icons/Tela" ]; then
+    git clone --depth 1 https://github.com/vinceliuice/Tela-icon-theme.git /tmp/tela-icons
+    /tmp/tela-icons/install.sh -d "$HOME/.local/share/icons"
+    rm -rf /tmp/tela-icons
+  fi
+  for font in JetBrainsMono Iosevka; do
+    if ! fc-list | grep -qi "$font"; then
+      curl -fsSL "https://github.com/ryanoasis/nerd-fonts/releases/latest/download/${font}.tar.xz" -o "/tmp/${font}.tar.xz"
+      tar -xJf "/tmp/${font}.tar.xz" -C "$HOME/.local/share/fonts"
+      rm -f "/tmp/${font}.tar.xz"
+    fi
+  done
+  fc-cache -fv >/dev/null 2>&1 || true
+  cat <<'EOF' > "$HOME/.config/gtk-3.0/settings.ini"
+[Settings]
+gtk-theme-name=Dracula
+gtk-icon-theme-name=Tela
+gtk-font-name=Sans 10
+gtk-application-prefer-dark-theme=1
+EOF
+  cat <<'EOF' > "$HOME/.gtkrc-2.0"
+gtk-theme-name="Dracula"
+gtk-icon-theme-name="Tela"
+gtk-font-name="Sans 10"
+EOF
+  gsettings set org.gnome.desktop.interface gtk-theme "Dracula" 2>/dev/null || true
+  gsettings set org.gnome.desktop.interface icon-theme "Tela" 2>/dev/null || true
+  gsettings set org.gnome.desktop.interface font-name "Sans 10" 2>/dev/null || true
+}
+
 install_picom_and_helpers() {
     if [ ! -x /usr/local/bin/picom ]; then sudo apt update && sudo apt install -y meson ninja-build cmake libconfig-dev libdbus-1-dev libegl-dev libev-dev libgl-dev libepoxy-dev libpcre2-dev libpixman-1-dev libx11-xcb-dev libxcb1-dev libxcb-composite0-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-glx0-dev libxcb-image0-dev libxcb-present-dev libxcb-randr0-dev libxcb-render0-dev libxcb-render-util0-dev libxcb-shape0-dev libxcb-util-dev libxcb-xfixes0-dev libxext-dev uthash-dev && git clone --depth 1 --branch v13 https://github.com/yshui/picom.git /tmp/picom-v13 && meson setup --buildtype=release /tmp/picom-v13 /tmp/picom-v13/build && ninja -C /tmp/picom-v13/build && sudo ninja -C /tmp/picom-v13/build install && rm -rf /tmp/picom-v13; fi
 
@@ -534,6 +587,9 @@ run_selected_steps() {
   [ "${SELECTED[1]}" -eq 1 ] && install_missing_packages
   [ "${SELECTED[2]}" -eq 1 ] && install_fonts
   [ "${SELECTED[3]}" -eq 1 ] && install_picom_and_helpers
+  install_gtk_and_fonts
+  install_cava_and_tty_clock
+  install_kew
   [ "${SELECTED[4]}" -eq 1 ] && install_single_dotfile "i3"
   [ "${SELECTED[5]}" -eq 1 ] && install_single_dotfile "polybar"
   [ "${SELECTED[6]}" -eq 1 ] && install_single_dotfile "rofi"
