@@ -323,6 +323,19 @@ install_fonts() {
   fi
 }
 
+install_fastfetch() {
+  echo "==> Installing fastfetch and config..."
+  if ! command -v fastfetch >/dev/null 2>&1; then
+    sudo apt update && sudo apt install -y fastfetch 2>/dev/null || {
+      sudo apt install -y software-properties-common && sudo add-apt-repository -y ppa:zhangsongcui3371/fastfetch && sudo apt update && sudo apt install -y fastfetch || true
+    }
+  fi
+  mkdir -p "$HOME/.config/fastfetch"
+  if [ -f "Dotfiles/fastfetch/config.jsonc" ]; then
+    cp -f "Dotfiles/fastfetch/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
+  fi
+}
+
 install_kew() {
   echo "==> Installing kew..."
   sudo apt install -y kew 2>/dev/null || {
@@ -590,6 +603,7 @@ run_selected_steps() {
   install_gtk_and_fonts
   install_cava_and_tty_clock
   install_kew
+  install_fastfetch
   [ "${SELECTED[4]}" -eq 1 ] && install_single_dotfile "i3"
   [ "${SELECTED[5]}" -eq 1 ] && install_single_dotfile "polybar"
   [ "${SELECTED[6]}" -eq 1 ] && install_single_dotfile "rofi"

@@ -1,107 +1,105 @@
 {
-  "$schema": "https://github.com",
-  "logo": {
-    "position": "auto",
-    "padding": {
-      "top": 0,
-      "right": 2
-    }
+"$schema": "https://github.com",
+"logo": {
+"position": "auto",
+"padding": {
+  "top": 0,
+  "right": 2
+}
+},
+"display": {
+"disableLinewrap": false,
+"separator": "",
+"key": {
+  "width": 13,
+  "paddingLeft": 2
+},
+"duration": {
+  "abbreviation": true,
+  "spaceBeforeUnit": "never"
+},
+"size": {
+  "ndigits": 1
+},
+"color": {
+  "keys": "light_red",
+  "title": "cyan",
+  "separator": "dim_white",
+  "output": "white"
+},
+"bar": {
+  "width": 6,
+  "char": {
+    "elapsed": "━",
+    "total": "─"
   },
-  "display": {
-    "disableLinewrap": false,
-    "separator": "",
-    "key": {
-      "width": 13,
-      "paddingLeft": 2
-    },
-    "duration": {
-      "abbreviation": true,
-      "spaceBeforeUnit": "never"
-    },
-    "size": {
-      "ndigits": 1
-    },
-    "color": {
-      "keys": "light_red",
-      "title": "cyan",
-      "separator": "dim_white",
-      "output": "white"
-    },
-    "bar": {
-      "width": 6,
-      "char": {
-        "elapsed": "━",
-        "total": "─"
-      },
-      "border": null
-    },
-    "percent": {
-      "type": ["bar", "num", "num-color"]
-    }
-  },
-  "modules": [
-    {
-      "type": "title",
-      "format": "  {6}{7}{8}",
-      "color": {
-        "user": "light_red",
-        "at": "dim_white",
-        "host": "cyan"
-      }
-    },
-    {
-      "type": "separator",
-      "string": "─",
-      "outputColor": "dim_white"
-    },
-    {
-      "type": "os",
-      "key": "OS       ❯",
-      "format": "{2}"
-    },
-    {
-      "type": "kernel",
-      "key": "Kernel   ❯",
-      "format": "{2}"
-    },
-    {
-      "type": "uptime",
-      "key": "Uptime   ❯"
-    },
-    {
-      "type": "shell",
-      "key": "Shell    ❯",
-      "format": "{6}"
-    },
-    {
-      "type": "wm",
-      "key": "WM       ❯",
-      "format": "{2}"
-    },
-    {
-      "type": "terminal",
-      "key": "Terminal ❯",
-      "format": "{5}"
-    },
-    {
-      "type": "cpu",
-      "key": "CPU      ❯",
-      "format": "i3 M 370"
-    },
-    {
-      "type": "gpu",
-      "key": "GPU      ❯",
-      "format": "Intel Integrated"
-    },
-    {
-      "type": "memory",
-      "key": "Memory   ❯"
-    },
-    "break",
-    {
-      "type": "colors",
-      "symbol": "circle",
-      "paddingLeft": 2
-    }
-  ]
+  "border": null
+},
+"percent": {
+  "type": ["bar", "num", "num-color"]
+}
+},
+"modules": [
+{
+  "type": "title",
+  "format": "  {6}{7}{8}",
+  "color": {
+    "user": "light_red",
+    "at": "dim_white",
+    "host": "cyan"
+  }
+},
+{
+  "type": "separator",
+  "string": "─",
+  "outputColor": "dim_white"
+},
+{
+  "type": "os",
+  "key": "OS       ❯",
+  "format": "{2}"
+},
+{
+  "type": "kernel",
+  "key": "Kernel   ❯",
+  "format": "{2}"
+},
+{
+  "type": "uptime",
+  "key": "Uptime   ❯"
+},
+{
+  "type": "shell",
+  "key": "Shell    ❯",
+  "format": "{6}"
+},
+{
+  "type": "wm",
+  "key": "WM       ❯",
+  "format": "{2}"
+},
+{
+  "type": "terminal",
+  "key": "Terminal ❯",
+  "format": "{5}"
+},
+{
+  "type": "cpu",
+  "key": "CPU      ❯"
+},
+{
+  "type": "gpu",
+  "key": "GPU      ❯"
+},
+{
+  "type": "memory",
+  "key": "Memory   ❯"
+},
+"break",
+{
+  "type": "colors",
+  "symbol": "circle",
+  "paddingLeft": 2
+}
+]
 }
