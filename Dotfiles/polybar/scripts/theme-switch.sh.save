@@ -3,7 +3,7 @@
 # Base directories
 POLYBAR_DIR="$HOME/.config/i3/polybar"
 ROFI_DIR="$HOME/.config/rofi"
-WALLPAPER_DIR="/home/bhavesh/Desktop/Everything/Wallpaper"
+WALLPAPER_DIR="$HOME/Desktop/Everything/Wallpaper"
 
 # List of available themes
 options="Blue\nEvergreen\nMonochrome\nGreek"

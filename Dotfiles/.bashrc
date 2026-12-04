@@ -117,11 +117,11 @@ if ! shopt -oq posix; then
 fi
 
 # Custom Video Downloader Shortcuts
-dl1080() { yt-dlp -P "/home/bhavesh/Desktop/yt dl" -S "res:1080" "$1"; }
-dl720() { yt-dlp -P "/home/bhavesh/Desktop/yt dl" -S "res:720" "$1"; }
+dl1080() { yt-dlp -P "$HOME/Desktop/yt dl" -S "res:1080" "$1"; }
+dl720() { yt-dlp -P "$HOME/Desktop/yt dl" -S "res:720" "$1"; }
 
 # Created by `pipx` on 2026-08-15 04:50:53
-export PATH="$PATH:/home/bhavesh/.local/bin"
+export PATH="$PATH:$HOME/.local/bin"
 
 alias fastfetch="fastfetch --logo ~/.config/fastfetch/snowflake.txt"
 export PATH="$HOME/.local/bin:$PATH"
@@ -139,9 +139,9 @@ _reload_starship() {
 trap '_reload_starship' USR1
 
 spotdl() {
-  mkdir -p "/home/bhavesh/Desktop/Everything/music"
+  mkdir -p "$HOME/Desktop/Everything/music"
   source "$HOME/spotify-cli/venv/bin/activate"
-  command spotdl --output "/home/bhavesh/Desktop/Everything/music/{artists} - {title}.{output-ext}" "$@"
+  command spotdl --output "$HOME/Desktop/Everything/music/{artists} - {title}.{output-ext}" "$@"
   deactivate
 }
 

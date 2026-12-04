@@ -324,6 +324,8 @@ install_fonts() {
 }
 
 install_picom_and_helpers() {
+    if [ ! -x /usr/local/bin/picom ]; then sudo apt update && sudo apt install -y meson ninja-build cmake libconfig-dev libdbus-1-dev libegl-dev libev-dev libgl-dev libepoxy-dev libpcre2-dev libpixman-1-dev libx11-xcb-dev libxcb1-dev libxcb-composite0-dev libxcb-damage0-dev libxcb-dpms0-dev libxcb-glx0-dev libxcb-image0-dev libxcb-present-dev libxcb-randr0-dev libxcb-render0-dev libxcb-render-util0-dev libxcb-shape0-dev libxcb-util-dev libxcb-xfixes0-dev libxext-dev uthash-dev && git clone --depth 1 --branch v13 https://github.com/yshui/picom.git /tmp/picom-v13 && meson setup --buildtype=release /tmp/picom-v13 /tmp/picom-v13/build && ninja -C /tmp/picom-v13/build && sudo ninja -C /tmp/picom-v13/build install && rm -rf /tmp/picom-v13; fi
+
   echo "==> Installing picom-build and helper scripts..."
   mkdir -p "$HOME/.local/bin"
 

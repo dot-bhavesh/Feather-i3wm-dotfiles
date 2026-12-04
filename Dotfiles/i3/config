@@ -32,7 +32,7 @@ exec --no-startup-id dunst
 exec_always --no-startup-id nm-applet
 exec --no-startup-id killall redshift redshift-gtk 2>/dev/null; redshift-gtk -l 18.52:73.85 -t 4100:3700
 exec_always --no-startup-id killall parcellite 2>/dev/null; parcellite
-#exec_always --no-startup-id feh --bg-fill /home/bhavesh/Desktop/Everything/Wallpaper/upside-down-neon-city.jpg
+#exec_always --no-startup-id feh --bg-fill $HOME/Wallpaper/upside-down-neon-city.jpg
 
 #exec --no-startup-id picom
 exec_always --no-startup-id killall picom 2>/dev/null; sleep 1 && ~/picom-build/build/src/picom -b --config ~/.config/picom/picom.conf
@@ -55,7 +55,7 @@ exec_always --no-startup-id gsettings set org.gnome.desktop.interface icon-theme
 # Use Mouse+$mod to drag floating windows
 floating_modifier $mod
 
-bindsym Scroll_Lock exec --no-startup-id /home/bhavesh/scroll_lock_toggle.sh
+bindsym Scroll_Lock exec --no-startup-id $HOME/scroll_lock_toggle.sh
 
 #flamshot launcher mode 
 bindsym Shift+Print exec --no-startup-id flameshot gui --delay 3000
@@ -74,7 +74,7 @@ bindsym Print exec --no-startup-id flameshot gui
 bindsym Mod1+space exec --no-startup-id pkill rofi || rofi -show drun -show-icons -kb-cancel "Alt+space"
 
 # Rofi Power Menu (Ctrl + Alt + L)
-bindsym Control+$mod+l exec --no-startup-id /home/bhavesh/.config/rofi/powermenu.sh
+bindsym Control+$mod+l exec --no-startup-id $HOME/.config/rofi/powermenu.sh
 #bindsym $mod+Tab exec --no-startup-id rofi -show window -theme window
 
 # Start web browser with Windows + B
