@@ -6,7 +6,7 @@ font pango:JetBrainsMono Nerd Font 9.5
 # =========================================================================
 # WINDOW RULES & STRUTS (Must load before apps)
 # =========================================================================
-# Prevent Plank from reserving screen margins (struts)
+
 
 for_window [class="Plank"] floating enable, border none, focus_on_window_activation none
 for_window [class="Conky"] floating enable, border none, sticky enable, no_focus
@@ -14,6 +14,9 @@ for_window [class="Conky"] floating enable, border none, sticky enable, no_focus
 # =========================================================================
 # AUTOSTART BACKGROUND SERVICES & APPLICATIONS
 # =========================================================================
+
+#policykit
+exec --no-startup-id /usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1
 
 # Touchpad tap-to-click and flat linear speed
 exec_always --no-startup-id xinput set-prop "ETPS/2 Elantech Touchpad" "libinput Tapping Enabled" 1
@@ -32,7 +35,9 @@ exec --no-startup-id dunst
 exec_always --no-startup-id nm-applet
 exec --no-startup-id killall redshift redshift-gtk 2>/dev/null; redshift-gtk -l 18.52:73.85 -t 4100:3700
 exec_always --no-startup-id killall parcellite 2>/dev/null; parcellite
-#exec_always --no-startup-id feh --bg-fill $HOME/Wallpaper/upside-down-neon-city.jpg
+#exec_always --no-startup-id feh --bg-fill /home/bhavesh/Desktop/Everything/Wallpaper/upside-down-neon-city.jpg
+
+exec --no-startup-id xfce4-power-manager
 
 #exec --no-startup-id picom
 exec_always --no-startup-id killall picom 2>/dev/null; sleep 1 && ~/picom-build/build/src/picom -b --config ~/.config/picom/picom.conf
@@ -55,7 +60,7 @@ exec_always --no-startup-id gsettings set org.gnome.desktop.interface icon-theme
 # Use Mouse+$mod to drag floating windows
 floating_modifier $mod
 
-bindsym Scroll_Lock exec --no-startup-id $HOME/scroll_lock_toggle.sh
+bindsym Scroll_Lock exec --no-startup-id /home/bhavesh/scroll_lock_toggle.sh
 
 #flamshot launcher mode 
 bindsym Shift+Print exec --no-startup-id flameshot gui --delay 3000
@@ -74,7 +79,7 @@ bindsym Print exec --no-startup-id flameshot gui
 bindsym Mod1+space exec --no-startup-id pkill rofi || rofi -show drun -show-icons -kb-cancel "Alt+space"
 
 # Rofi Power Menu (Ctrl + Alt + L)
-bindsym Control+$mod+l exec --no-startup-id $HOME/.config/rofi/powermenu.sh
+bindsym Control+$mod+l exec --no-startup-id /home/bhavesh/.config/rofi/powermenu.sh
 #bindsym $mod+Tab exec --no-startup-id rofi -show window -theme window
 
 # Start web browser with Windows + B
@@ -87,10 +92,6 @@ bindsym --release Mod4+e exec thunar
 bindsym Control+Shift+Escape exec --no-startup-id xfce4-taskmanager
 
 # Change focus
-bindsym $mod+Left focus left
-bindsym $mod+Down focus down
-bindsym $mod+Up focus up
-bindsym $mod+Right focus right
 
 bindsym $mod+h focus left
 bindsym $mod+j focus down
@@ -190,7 +191,7 @@ bindsym $mod+Shift+Escape exec "i3-nagbar -t warning -m 'Exit i3?' -B 'Yes' 'i3-
 # =========================================================================
 # GAPS & MARGINS
 # =========================================================================
-gaps inner 5
+gaps inner 7
 gaps left 2
 gaps right 2  
 gaps bottom 2
@@ -204,9 +205,9 @@ default_border pixel 2
 default_floating_border pixel 2
 
 # Window border colors     border  background text    indicator child_border
-client.focused             #d5c4a1 #232724 #d5c4a1 #d5c4a1 #d5c4a1
-client.focused_inactive    #7c6f64 #232724 #7c6f64 #7c6f64 #7c6f64
-client.unfocused           #7c6f64 #232724 #7c6f64 #7c6f64 #7c6f64
+client.focused             #dedee0 #242424 #dedee0 #dedee0 #dedee0
+client.focused_inactive    #8c8c8c #242424 #8c8c8c #8c8c8c #8c8c8c
+client.unfocused           #8c8c8c #242424 #8c8c8c #8c8c8c #8c8c8c
 client.urgent              #fab387 #1e1e2e    #fab387   #fab387   #fab387
 
 # Press Ctrl + W to open your wallpaper picker menu
@@ -224,4 +225,7 @@ bindsym Mod4+Up    exec --no-startup-id brightnessctl set +5%
 bindsym Mod4+Down  exec --no-startup-id brightnessctl set 5%-
 
 bindsym $mod+Shift+t exec --no-startup-id ~/.config/i3/polybar/scripts/theme-switch.sh
+
+
+floating_modifier $mod
 
