@@ -90,9 +90,10 @@ Click any theme below to expand its 4-screenshot preview:
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/dot-bhavesh/Feather-i3wm-dotfiles.git](https://github.com/dot-bhavesh/Feather-i3wm-dotfiles.git) ~/Feather-i3wm-dotfiles
+git clone --depth 1 https://github.com/dot-bhavesh/Feather-i3wm-dotfiles ~/Feather-i3wm-dotfiles
 cd ~/Feather-i3wm-dotfiles
 ```
+
 
 ### 2. Run `install.sh`
 
